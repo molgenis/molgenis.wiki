@@ -1,4 +1,3 @@
 # Welcome to MOLGENIS 
 
-This is home of MOLGENIS documentation. See navigation menu on the right.
-Some documentation is still being produced (marked in red). Please let us know what you would like to know.
+This wiki page is deprecated. For the complete documentation of MOLGENIS, please visit http://molgenis.github.io/
